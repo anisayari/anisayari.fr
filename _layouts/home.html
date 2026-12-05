@@ -1,5 +1,44 @@
----
-layout: default
----
-
-{% include projects.html %}
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>{{ site.title | escape }} · Projets en intelligence artificielle</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Navigation principale">
+      {% for item in site.data.settings.menu %}<a href="{{ item.url | escape }}">{{ item.name }}</a>{% endfor %}
+    </nav>
+  </header>
+  <main>
+    <p class="eyebrow">Ingénieur en intelligence artificielle</p>
+    <h1>De la recherche<br>à l’image.</h1>
+    <p class="lead">Je suis Anis Ayari. Je crée des outils pour travailler sur les photos et j’explique les avancées de l’IA dans Defend Intelligence.</p>
+    <section aria-labelledby="projets">
+      <h2 id="projets" tabindex="-1">Projets</h2>
+      <ul>
+        {% for project in site.data.settings.projects %}
+        <li>
+          <a class="project" href="{{ project.url | escape }}">
+            <span class="index">0{{ forloop.index }} / {{ project.theme }}</span>
+            <h3>{{ project.name | escape }} <span aria-hidden="true">↗</span></h3>
+            <p>{{ project.text | escape }}</p>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/anisayari">GitHub</a>
+    <a href="https://anisayari.com/fr/contact">Me contacter</a>
+  </footer>
+</body>
+</html>

@@ -7,6 +7,9 @@ plugins:   [jekyll-sitemap, jekyll-feed,  jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 
-title:		   "Portfolio Jekyll Theme"
-description: "Powered by Jekyll and GitHub Pages"
-author:      "Paul Le"
+title: "Anis Ayari"
+description: "Projets d’Anis Ayari en intelligence artificielle, restauration de photos et vulgarisation scientifique."
+author: "Anis Ayari"
+url: "https://anisayari.fr"
+lang: fr
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, portfolio-jekyll-theme.gemspec, projects, pages, _posts, assets/css/all.sass, assets/img/projects]

@@ -1,59 +1,30 @@
-#-------------------------------
-# General Site Settings
-
 menu:
-- {name: 'Projects', url: ''}
-- {name: 'Blog',     url: 'blog'}
-- {name: 'About',    url: 'about'}
-- {name: 'Contact',  url: 'contact'}
-
-#-------------------------------
-# Projects Section
-
+  - {name: "Projets", url: "#projets"}
+  - {name: "Publications", url: "https://anisayari.com/"}
 projects:
-- {name: 'Project One',   url: 'proj-1'}
-- {name: 'Project Two',   url: 'proj-2'}
-- {name: 'Project Three', url: 'proj-3'}
-- {name: 'Project Four',  url: 'proj-4'}
-- {name: 'Project Five',  url: 'proj-5'}
-
-#-------------------------------
-# Contact Section
-
+  - name: Defend Intelligence
+    theme: Actualités
+    url: https://defendintelligence.com/
+    text: Lire les dernières nouvelles de l’IA, retrouver les sources des articles et écouter le journal.
+  - name: Shoot IA
+    theme: Portrait
+    url: https://shootia.fr/
+    text: Tester différents styles de portraits professionnels à partir de ses propres photos.
+  - name: Ancien AI
+    theme: Photographie
+    url: https://ancien.ai/
+    text: Restaurer une photo ancienne et comparer le résultat avec l’original.
+  - name: DeepLayer AI
+    theme: Entreprise
+    url: https://deeplayer.ai/
+    text: Découvrir les applications de l’intelligence artificielle pour les équipes métier.
 social:
-- {icon: 'twitter',   link: 'https://twitter.com/paululele'}
-- {icon: 'instagram', link: 'https://instagram.com/paululele'}
-- {icon: 'github',    link: 'https://github.com/lenpaul'}
-- {icon: 'linkedin',  link: 'https://linkedin.com/in/lenpaul'}
-- {icon: 'envelope',  link: 'mailto:mailto:l.nguyen.paul@gmail.com'}
-
-# social network icons available: 'twitter' / 'facebook' / 'github' / 'pinterest' 'google-plus' / 'linkedin' / 'youtube' / 'instagram' / 'dribbble' / 'behance' / 'soundcloud' / 'vine'
-
-#-------------------------------
-# SEO Section
-
-# NOTE: Providing SEO information will make this website more searchable on the internet.
-
+  - {icon: github, link: "https://github.com/anisayari"}
 seo:
-  description: 'Personal portfolio powered by Jekyll and GitHub Pages '
-  rel-author: 'https://plus.google.com/u/0/#'
-  rel-publisher: 'https://plus.google.com/u/0/#'
-
-#-------------------------------
-# Google Analytics Section
-
-# Analytics helps you understand who visits your website.
-# Learn more at: http://support.google.com/analytics/answer/1008065
-
-# NOTE: If you want to use Google Analytics for basic web tracking: Just uncomment and enter your UA-Code here.
-
-# If you are not using Google Analytics, please change 'google-ID' to an empty string
-google-analytics-ua: 'UA-112060364-3'
-
-#-------------------------------
-# Disqus Section
-
-# Change to true for Disqus comments
+  description: "Projets d’Anis Ayari en intelligence artificielle et photographie."
+  rel-author: "https://anisayari.com/"
+  rel-publisher: "https://anisayari.fr/"
+google-analytics-ua: ""
 disqus:
   comments: false
-  disqus_shortname: ''
+  disqus_shortname: ""
