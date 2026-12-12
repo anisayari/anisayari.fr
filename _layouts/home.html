@@ -5,29 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  {% if page.not_found %}
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <meta name="robots" content="noindex">
+  {% else %}
   <title>{{ site.title | escape }} · Projets en intelligence artificielle</title>
   <meta name="description" content="{{ site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
   <header>
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
     <nav aria-label="Navigation principale">
-      {% for item in site.data.settings.menu %}<a href="{{ item.url | escape }}">{{ item.name }}</a>{% endfor %}
+      {% for item in site.data.settings.menu %}<a href="{{ item.url | escape }}">{{ item.name | escape }}</a>{% endfor %}
     </nav>
   </header>
-  <main>
+  <main id="contenu" tabindex="-1">
+    {% if page.not_found %}
+    <p class="eyebrow">Erreur 404</p>
+    <h1>Page introuvable</h1>
+    <p class="lead">Cette adresse ne correspond à aucune page de l’ancienne vitrine.
+      Retrouvez mes publications sur <a href="https://anisayari.com/">anisayari.com</a>
+      ou explorez mes projets ci-dessous.</p>
+    {% else %}
     <p class="eyebrow">Ingénieur en intelligence artificielle</p>
     <h1>De la recherche<br>à l’image.</h1>
     <p class="lead">Je suis Anis Ayari. Je crée des outils pour travailler sur les photos et j’explique les avancées de l’IA dans Defend Intelligence.</p>
+    {% endif %}
     <section aria-labelledby="projets">
       <h2 id="projets" tabindex="-1">Projets</h2>
       <ul>
         {% for project in site.data.settings.projects %}
         <li>
           <a class="project" href="{{ project.url | escape }}">
-            <span class="index">0{{ forloop.index }} / {{ project.theme }}</span>
+            <span class="index">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }} / {{ project.theme | escape }}</span>
             <h3>{{ project.name | escape }} <span aria-hidden="true">↗</span></h3>
             <p>{{ project.text | escape }}</p>
           </a>

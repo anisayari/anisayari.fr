@@ -21,3 +21,8 @@ h3 span { font-size: .6em; }
 .project:hover, .project:focus-visible { border-color: currentColor; }
 .project p { margin-block: .7rem 0; color: #415851; }
 @media (max-width: 26rem) { header { display: block; } .brand { display: inline-flex; } }
+.skip { position: absolute; top: .5rem; left: .5rem; background: white; padding: .8rem 1rem; }
+.skip:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; overflow: hidden; white-space: nowrap; }
+main, #projets { scroll-margin-block-start: 1rem; }
+.lead a { overflow-wrap: anywhere; padding-block: 0; }
+@media (forced-colors: active) { .project { border-color: LinkText; } }
